@@ -10,7 +10,7 @@ services:
     ports:
       - 6379:6379
     command: redis-server --save 60 1 --loglevel warning
-  
+
   server:
     build: .
     ports:
@@ -30,4 +30,5 @@ services:
     restart: "no"
     extends:
       service: server
+    ports:
     command: composer update
