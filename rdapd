@@ -22,7 +22,7 @@ if (realpath(__FILE__) == realpath(array_shift($argv))) { // @phpstan-ignore-lin
 
 final class rdapd {
 
-    const SSL_PROTOCOLS = Constant::SSL_TLSv1_3 | Constant::SSL_TLSv1_2;
+    const SSL_PROTOCOLS = Constant::SSL_TLSv1_3 | Constant::SSL_TLSv1_2; // @phpstan-ignore-line
 
     const SSL_CIPHERS = [
         'ECDHE-ECDSA-AES128-GCM-SHA256',
@@ -62,7 +62,7 @@ final class rdapd {
         $server = new server(
             host:       $addr,
             port:       $port,
-            sock_type:  ($tls ? Constant::SOCK_TCP | Constant::SSL : Constant::SOCK_TCP),
+            sock_type:  ($tls ? Constant::SOCK_TCP | Constant::SSL : Constant::SOCK_TCP), // @phpstan-ignore-line
         );
 
         fprintf(STDERR, "%s %s(): configuring server...\n", gmdate('r'), __METHOD__);
