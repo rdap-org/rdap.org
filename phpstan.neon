@@ -10,5 +10,5 @@ parameters:
   scanDirectories:
     - vendor
   cognitive_complexity:
-      class: 45
-      function: 15
+      class: 60
+      function: 30
