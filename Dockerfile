@@ -1,6 +1,6 @@
-FROM gbxyz/openswoole:php85-resolute
+FROM gbxyz/openswoole:php86-resolute
 
-RUN apt -qqq install php8.5-redis
+RUN apt -qqq install php8.6-redis
 
 WORKDIR /app
 
